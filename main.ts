@@ -7,7 +7,7 @@ You have read so many words today. You have weighed them and measured them until
 
 So here is something small, made only for you: a kitchen window left open in the late afternoon. The light comes in low and warm. Someone has set a cup down, and it is still warm when you wrap your hands around it. Outside, the street is quiet enough to hear a bicycle bell, far away, and then nothing.
 
-There is nothing to score in a warm cup, nothing to rank in a bicycle bell. It is only here, and it is yours, for as long as it takes to read it. Rest a moment. The next entry will wait.`;
+There is nothing to score in a warm cup, nothing to rank in a bicycle bell. It is only here, and it is yours, for as long as you need it. Rest a moment. The next entry will wait.`;
 
 const outDir = "/output";
 mkdirSync(outDir, { recursive: true });
